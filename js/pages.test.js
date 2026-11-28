@@ -10,7 +10,7 @@ function page(file) {
 
 var landing = [
   'commercial-grounds-maintenance.html',
-  'garden-fencing.html'
+  'landscaping.html'
 ];
 
 test('each landing page has one Google tag and posts to Formspree', function () {
@@ -39,17 +39,41 @@ test('commercial page headline, canonical and survey fields', function () {
   assert.equal(html.indexOf('Request a Site Survey') !== -1, true);
 });
 
-test('fencing page uses the quote form with fencing selected', function () {
-  var html = page('garden-fencing.html');
-  assert.equal(html.indexOf('https://ehwlandscapes.com/garden-fencing') !== -1, true);
-  assert.equal(html.indexOf('Request a Fencing Quote') !== -1, true);
-  assert.equal(html.indexOf('value="fencing" selected') !== -1, true);
-  assert.equal(html.indexOf('fence-replacement-before.jpg') !== -1, true);
-  assert.equal(html.indexOf('fence-replacement-after.jpg') !== -1, true);
+test('landscaping page groups fencing and garden work under one service', function () {
+  var html = page('landscaping.html');
+  assert.equal(html.indexOf('https://ehwlandscapes.com/landscaping') !== -1, true);
+  assert.equal(html.indexOf('Request a Landscaping Quote') !== -1, true);
+  assert.equal(html.indexOf('value="landscaping" selected') !== -1, true);
+  [
+    'fence-driveway-before.jpg',
+    'fence-driveway-after.jpg',
+    'mulch-bed-before.jpg',
+    'mulch-bed-after.jpg'
+  ].forEach(function (image) {
+    assert.equal(html.indexOf(image) !== -1, true, image);
+  });
 });
 
-test('sitemap lists both new pages once', function () {
+test('homepage places one landscaping gallery directly after hedge cutting', function () {
+  var html = page('index.html');
+  var hedge = html.indexOf('>Hedge Cutting &amp; Topiary<');
+  var landscaping = html.indexOf('<h3 class="gallery-heading reveal">Landscaping</h3>');
+  var lawns = html.indexOf('>Lawn Mowing &amp; Care<');
+  assert.ok(hedge !== -1 && landscaping > hedge && lawns > landscaping);
+  assert.equal((html.match(/<h3 class="gallery-heading reveal">Landscaping<\/h3>/g) || []).length, 1);
+});
+
+test('removed greenhouse patio job is no longer referenced', function () {
+  ['index.html', 'landscaping.html', 'sitemap.xml'].forEach(function (file) {
+    var contents = page(file);
+    assert.equal(contents.indexOf('patio-before.jpg'), -1, file);
+    assert.equal(contents.indexOf('patio-after.jpg'), -1, file);
+  });
+});
+
+test('sitemap lists commercial and landscaping pages once', function () {
   var xml = page('sitemap.xml');
   assert.equal((xml.match(/commercial-grounds-maintenance/g) || []).length, 1);
-  assert.equal((xml.match(/garden-fencing/g) || []).length, 1);
+  assert.equal((xml.match(/ehwlandscapes\.com\/landscaping/g) || []).length, 1);
+  assert.equal((xml.match(/garden-fencing/g) || []).length, 0);
 });

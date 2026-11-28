@@ -70,10 +70,26 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ehwlandscapes.com/garden-fencing</loc>
-    <lastmod>2026-10-20</lastmod>
+    <loc>https://ehwlandscapes.com/landscaping</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-before.jpg</image:loc>
+      <image:caption>Overgrown shrubs and an old fence beside a driveway before landscaping</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-after.jpg</image:loc>
+      <image:caption>The cleared driveway after a new run of timber fence panels was installed</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-before.jpg</image:loc>
+      <image:caption>Garden bed beneath clipped shrubs before weeding and mulching</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-after.jpg</image:loc>
+      <image:caption>The garden bed after weeding, planting and a fresh bark mulch finish</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-vertical.jpg</image:loc>
       <image:caption>Hand-crafted, locally sourced fence panel by Acorngardens Landscapes</image:caption>
@@ -98,10 +114,18 @@
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-after.jpg</image:loc>
       <image:caption>New feather-edge fence installed by EHW Landscapes</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-before.jpg</image:loc>
+      <image:caption>Old concrete slabs beside a lawn before a new patio was laid in Hampshire</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-after.jpg</image:loc>
+      <image:caption>Cream patio slabs with a dark border laid in place of the old concrete path</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ehwlandscapes.com/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <!-- Temporarily hidden: hedge-topiary-02.jpg -->
@@ -229,14 +253,6 @@
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-after.jpg</image:loc>
       <image:caption>Roadside hedge cut flat and square with crisp edges after hedge trimming</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-before.jpg</image:loc>
-      <image:caption>Tired lawn and broken stepping stones beside a greenhouse before a new patio was laid</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-after.jpg</image:loc>
-      <image:caption>New Indian sandstone patio with a setts border laid by EHW Landscapes in Hampshire</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-before.jpg</image:loc>
