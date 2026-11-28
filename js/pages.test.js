@@ -63,6 +63,12 @@ test('homepage places one landscaping gallery directly after hedge cutting', fun
   assert.equal((html.match(/<h3 class="gallery-heading reveal">Landscaping<\/h3>/g) || []).length, 1);
 });
 
+test('homepage feature uses the completed fence photograph', function () {
+  var html = page('index.html');
+  assert.equal(html.indexOf('landscaping/fence-side-after.jpg') !== -1, true);
+  assert.equal(html.indexOf('gardens/garden-roses.jpg'), -1);
+});
+
 test('removed greenhouse patio job is no longer referenced', function () {
   ['index.html', 'landscaping.html', 'sitemap.xml'].forEach(function (file) {
     var contents = page(file);
