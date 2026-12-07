@@ -30,8 +30,9 @@
   </script>
   <script>
     try {
-      if (localStorage.getItem('ehw_cookie_consent') === 'granted') {
-        document.documentElement.classList.add('cookies-accepted');
+      var savedConsent = localStorage.getItem('ehw_cookie_consent');
+      if (savedConsent === 'granted' || savedConsent === 'denied') {
+        document.documentElement.classList.add('cookies-chosen');
       }
     } catch (e) {}
     (function () {
@@ -59,30 +60,6 @@
         setTimeout(go, 1000);
       }, true);
     })();
-    document.addEventListener('DOMContentLoaded', function () {
-      var bar = document.getElementById('cookie-bar');
-      if (!bar) return;
-      function hideBar() {
-        bar.classList.remove('is-visible');
-        bar.setAttribute('hidden', '');
-      }
-      function choose(granted) {
-        try { localStorage.setItem('ehw_cookie_consent', granted ? 'granted' : 'denied'); } catch (err) {}
-        gtag('consent', 'update', {
-          ad_storage: 'denied',
-          ad_user_data: 'denied',
-          ad_personalization: 'denied',
-          analytics_storage: granted ? 'granted' : 'denied'
-        });
-        if (granted) document.documentElement.classList.add('cookies-accepted');
-        hideBar();
-      }
-      var accept = document.getElementById('cookie-accept');
-      var reject = document.getElementById('cookie-reject');
-      if (accept) accept.addEventListener('click', function () { choose(true); });
-      if (reject) reject.addEventListener('click', function () { choose(false); });
-      if (document.documentElement.classList.contains('cookies-accepted')) hideBar();
-    });
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -541,7 +518,7 @@
         <span class="nap-divider" aria-hidden="true">·</span>
         <span class="nap-line">
           <span class="nap-label">Hours</span>
-          <span class="nap-value">Mon–Sat, 8am–6pm</span>
+          <span class="nap-value">Mon–Fri, 8am–5pm</span>
         </span>
       </div>
 

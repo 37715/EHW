@@ -3,12 +3,12 @@
    No names, emails, phone numbers or message text are sent.
    ============================================================ */
 (function (root, factory) {
-  var api = factory();
+  var api = factory(root);
   if (typeof module === 'object' && module.exports) {
     module.exports = api;
   }
   root.EHWAnalytics = api;
-}(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+}(typeof globalThis !== 'undefined' ? globalThis : this, function (root) {
   'use strict';
 
   var STORAGE_KEY = 'ehw_cookie_consent';
@@ -146,28 +146,39 @@
 
   function initConsentUi(gtagFn, storage, doc) {
     if (!doc || !doc.body) return;
-    if (doc.getElementById && doc.getElementById('cookie-bar')) return;
+    var bar = doc.getElementById && doc.getElementById('cookie-bar');
+    if (bar && bar.__ehwConsentBound) return;
     var stored = readStoredConsent(storage);
 
-    var bar = doc.createElement('div');
-    bar.className = 'cookie-bar';
-    bar.id = 'cookie-bar';
-    bar.setAttribute('role', 'dialog');
-    bar.setAttribute('aria-labelledby', 'cookie-bar-copy');
-    bar.innerHTML =
-      '<p class="cookie-bar-copy" id="cookie-bar-copy">We use analytics to see which pages help people find us. We don\u2019t send names, emails or phone numbers.</p>' +
-      '<div class="cookie-bar-actions">' +
-        '<button type="button" class="cookie-bar-accept" id="cookie-accept">Accept</button>' +
-        '<button type="button" class="cookie-bar-reject" id="cookie-reject">No thanks</button>' +
-      '</div>';
-    doc.body.appendChild(bar);
+    if (!bar) {
+      bar = doc.createElement('div');
+      bar.className = 'cookie-bar';
+      bar.id = 'cookie-bar';
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-labelledby', 'cookie-bar-copy');
+      bar.innerHTML =
+        '<p class="cookie-bar-copy" id="cookie-bar-copy">We use analytics to see which pages help people find us. We don\u2019t send names, emails or phone numbers.</p>' +
+        '<div class="cookie-bar-actions">' +
+          '<button type="button" class="cookie-bar-accept" id="cookie-accept">Accept</button>' +
+          '<button type="button" class="cookie-bar-reject" id="cookie-reject">No thanks</button>' +
+        '</div>';
+      doc.body.appendChild(bar);
+    }
+    bar.__ehwConsentBound = true;
+    var returnFocus = null;
 
     function hideBar() {
       bar.classList.remove('is-visible');
       bar.setAttribute('hidden', '');
+      doc.documentElement.classList.add('cookies-chosen');
+      if (returnFocus) {
+        returnFocus.focus();
+        returnFocus = null;
+      }
     }
 
     function showBar() {
+      doc.documentElement.classList.remove('cookies-chosen');
       bar.removeAttribute('hidden');
       bar.classList.add('is-visible');
     }
@@ -191,7 +202,11 @@
       settings.id = 'cookie-settings';
       settings.className = 'footer-cookie-btn';
       settings.textContent = 'Cookies';
-      settings.addEventListener('click', showBar);
+      settings.addEventListener('click', function () {
+        returnFocus = settings;
+        showBar();
+        bar.querySelector('#cookie-accept').focus();
+      });
       footerNav.appendChild(settings);
     }
   }
@@ -199,7 +214,10 @@
   function init(gtagFn, doc, storage) {
     var gtag = gtagFn || (typeof root.gtag === 'function' ? root.gtag : function () {});
     var documentRef = doc || (typeof document !== 'undefined' ? document : null);
-    var store = storage || (typeof localStorage !== 'undefined' ? localStorage : { getItem: function () { return null; }, setItem: function () {} });
+    var store = storage;
+    // Accessing localStorage itself can throw when browser storage is blocked.
+    try { if (!store) store = root.localStorage; } catch (e) { /* unavailable */ }
+    if (!store) store = { getItem: function () { return null; }, setItem: function () {} };
     bindTelClicks(gtag, documentRef);
     initConsentUi(gtag, store, documentRef);
   }

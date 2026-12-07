@@ -2,281 +2,223 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://ehwlandscapes.com/hedge-cutting</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://ehwlandscapes.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/logo/ehw_logo_transparent.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/hero/lawn-topiary-sea.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-side-after.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-wall-trimmed.jpg</image:loc>
-      <image:caption>A roadside hedge cut flat and level along the top of a brick wall in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-before.jpg</image:loc>
-      <image:caption>An overgrown garden hedge before it was cut back in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-after.jpg</image:loc>
-      <image:caption>The same hedge cut flat and square, with the clippings cleared</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-estate-topiary.jpg</image:loc>
-      <image:caption>Cloud-pruned topiary and a clipped hedge along a brick wall, maintained by EHW Landscapes</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-topiary-row.jpg</image:loc>
-      <image:caption>A row of ball-shaped topiary clipped along a brick garden wall in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-before.jpg</image:loc>
-      <image:caption>Overgrown roadside privet hedge with a straggly top before hedge cutting in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-after.jpg</image:loc>
-      <image:caption>Roadside hedge cut flat and square with crisp edges after hedge trimming</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-lollipop-topiary.jpg</image:loc>
-      <image:caption>Lollipop topiary tree clipped into a perfect ball by EHW Landscapes on Hayling Island</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-driveway-trimmed.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-trimming-action.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-privet-trimmed.jpg</image:loc>
-      <image:caption>Variegated privet hedge cut square and level, with trimmings still on the lawn in Hampshire</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-vertical.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-feather.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-house.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-maple.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-caravan-park.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-tree.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-willow.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/commercial/billboard-treatment.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/ivy-removal-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/ivy-removal-after.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ehwlandscapes.com/hedge-cutting</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-wall-trimmed.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-estate-topiary.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-topiary-row.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-lollipop-topiary.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-driveway-trimmed.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-trimming-action.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-privet-trimmed.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-after.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ehwlandscapes.com/commercial-grounds-maintenance</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/commercial/billboard-treatment.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-before.jpg</image:loc>
-      <image:caption>Overgrown ivy and a tangled bed at a commercial frontage in Havant before cutting</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-after.jpg</image:loc>
-      <image:caption>The same Havant frontage after the ivy and overgrown bed were cut back</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-billboard-before.jpg</image:loc>
-      <image:caption>An overgrown hedge in front of a commercial billboard before it was cut back</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-billboard-after.jpg</image:loc>
-      <image:caption>The same hedge cut down in front of the billboard</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/commercial/billboard-treatment.jpg</image:loc>
-      <image:caption>EHW Landscapes spraying the grass in front of a commercial billboard in Havant</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://ehwlandscapes.com/landscaping</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-vertical.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-feather.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-after.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-after.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-before.jpg</image:loc>
-      <image:caption>Overgrown shrubs and an old fence beside a driveway before landscaping</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-driveway-after.jpg</image:loc>
-      <image:caption>The cleared driveway after a new run of timber fence panels was installed</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-before.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-after.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-before.jpg</image:loc>
-      <image:caption>Garden bed beneath clipped shrubs before weeding and mulching</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/mulch-bed-after.jpg</image:loc>
-      <image:caption>The garden bed after weeding, planting and a fresh bark mulch finish</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-vertical.jpg</image:loc>
-      <image:caption>Hand-crafted, locally sourced fence panel by Acorngardens Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-feather.jpg</image:loc>
-      <image:caption>Hand-crafted feather-edge fence panel by Acorngardens Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-before.jpg</image:loc>
-      <image:caption>Old garden fence before it was replaced</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-after.jpg</image:loc>
-      <image:caption>The same garden after a new fence was installed</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-before.jpg</image:loc>
-      <image:caption>A collapsing storm-damaged fence before it was replaced</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-after.jpg</image:loc>
-      <image:caption>New feather-edge fence installed by EHW Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-before.jpg</image:loc>
-      <image:caption>Old concrete slabs beside a lawn before a new patio was laid in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-after.jpg</image:loc>
-      <image:caption>Cream patio slabs with a dark border laid in place of the old concrete path</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ehwlandscapes.com/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <!-- Temporarily hidden: hedge-topiary-02.jpg -->
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-wall-trimmed.jpg</image:loc>
-      <image:caption>A roadside hedge cut flat and level along the top of a brick wall in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-before.jpg</image:loc>
-      <image:caption>Old concrete slabs beside a lawn before a new patio was laid in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/patio-path-after.jpg</image:loc>
-      <image:caption>Cream patio slabs with a dark border laid in place of the old concrete path</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-before.jpg</image:loc>
-      <image:caption>An overgrown garden hedge before it was cut back in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-garden-after.jpg</image:loc>
-      <image:caption>The same hedge cut flat and square, with the clippings cleared</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-estate-topiary.jpg</image:loc>
-      <image:caption>Cloud-pruned topiary and a clipped hedge along a brick wall, maintained by EHW Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-topiary-row.jpg</image:loc>
-      <image:caption>A row of ball-shaped topiary clipped along a brick garden wall in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-tree.jpg</image:loc>
-      <image:caption>Striped lawn mown in a long curve through a planted garden in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-caravan-park.jpg</image:loc>
-      <image:caption>Freshly cut grass at a caravan pitch in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-maple.jpg</image:loc>
-      <image:caption>Striped lawn with a red maple after mowing in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-willow.jpg</image:loc>
-      <image:caption>Striped lawn running the length of a garden after mowing in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-before.jpg</image:loc>
-      <image:caption>Overgrown ivy and a tangled bed at a commercial frontage in Havant before cutting</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/commercial-sign-after.jpg</image:loc>
-      <image:caption>The same Havant frontage after the ivy and overgrown bed were cut back</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/commercial/billboard-treatment.jpg</image:loc>
-      <image:caption>EHW Landscapes spraying the grass in front of a commercial billboard in Havant</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-trimming-action.jpg</image:loc>
-      <image:caption>EHW Landscapes cutting a tall garden hedge in Emsworth, South Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/hero/lawn-topiary-sea.jpg</image:loc>
-      <image:caption>A freshly cut lawn with clipped topiary along a brick wall, and the sea beyond the garden</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-striped-house.jpg</image:loc>
-      <image:caption>A long striped lawn freshly mown beside a house in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-01.jpg</image:loc>
-      <image:caption>Freshly mown lawn after a lawn mowing round on Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-02.jpg</image:loc>
-      <image:caption>Striped lawn cut and edged in Havant, South Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-03.jpg</image:loc>
-      <image:caption>Large striped lawn maintained by EHW Landscapes in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/lawns/lawn-new-04.jpg</image:loc>
-      <image:caption>Roadside lawn cut and edged in Emsworth by EHW Landscapes</image:caption>
-    </image:image>
-    <!-- Temporarily hidden: lawn-new-05.jpg and lawn-new-06.jpg -->
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-vertical.jpg</image:loc>
-      <image:caption>Hand-crafted, locally sourced fence panel by Acorngardens Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/fencing/acorn-panel-feather.jpg</image:loc>
-      <image:caption>Hand-crafted feather-edge fence panel by Acorngardens Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/gardens/garden-02.jpg</image:loc>
-      <image:caption>Formal garden with clipped hedges and stone path, maintained on Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/landscaping/fence-side-after.jpg</image:loc>
-      <image:caption>A completed run of timber fence panels beside a cleared driveway in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-lollipop-topiary.jpg</image:loc>
-      <image:caption>Lollipop topiary tree clipped into a perfect ball by EHW Landscapes on Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-driveway-trimmed.jpg</image:loc>
-      <image:caption>Privet hedge cut square and level along a driveway in Havant, Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/hedges/hedge-privet-trimmed.jpg</image:loc>
-      <image:caption>Variegated privet hedge cut square and level, with trimmings still on the lawn in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/mulching/mulch-border-01.jpg</image:loc>
-      <image:caption>Weeded border finished with a deep bark mulch to lock in moisture and suppress weeds, Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-before.jpg</image:loc>
-      <image:caption>Overgrown roadside privet hedge with a straggly top before hedge cutting in Hampshire</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/hedge-roadside-after.jpg</image:loc>
-      <image:caption>Roadside hedge cut flat and square with crisp edges after hedge trimming</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-before.jpg</image:loc>
-      <image:caption>Old garden fence before it was replaced</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-garden-after.jpg</image:loc>
-      <image:caption>The same garden after a new fence was installed</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-before.jpg</image:loc>
-      <image:caption>Collapsing storm-damaged fence before replacement on Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/fence-replacement-after.jpg</image:loc>
-      <image:caption>Brand new feather-edge fence installed by EHW Landscapes</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/ivy-removal-before.jpg</image:loc>
-      <image:caption>House wall overgrown with ivy before removal on Hayling Island</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ehwlandscapes.com/assets/images/work/transformations/ivy-removal-after.jpg</image:loc>
-      <image:caption>Clean brick house wall after EHW Landscapes removed the ivy in Hampshire</image:caption>
     </image:image>
   </url>
 </urlset>

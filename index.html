@@ -30,8 +30,9 @@
   </script>
   <script>
     try {
-      if (localStorage.getItem('ehw_cookie_consent') === 'granted') {
-        document.documentElement.classList.add('cookies-accepted');
+      var savedConsent = localStorage.getItem('ehw_cookie_consent');
+      if (savedConsent === 'granted' || savedConsent === 'denied') {
+        document.documentElement.classList.add('cookies-chosen');
       }
     } catch (e) {}
     (function () {
@@ -59,30 +60,6 @@
         setTimeout(go, 1000);
       }, true);
     })();
-    document.addEventListener('DOMContentLoaded', function () {
-      var bar = document.getElementById('cookie-bar');
-      if (!bar) return;
-      function hideBar() {
-        bar.classList.remove('is-visible');
-        bar.setAttribute('hidden', '');
-      }
-      function choose(granted) {
-        try { localStorage.setItem('ehw_cookie_consent', granted ? 'granted' : 'denied'); } catch (err) {}
-        gtag('consent', 'update', {
-          ad_storage: 'denied',
-          ad_user_data: 'denied',
-          ad_personalization: 'denied',
-          analytics_storage: granted ? 'granted' : 'denied'
-        });
-        if (granted) document.documentElement.classList.add('cookies-accepted');
-        hideBar();
-      }
-      var accept = document.getElementById('cookie-accept');
-      var reject = document.getElementById('cookie-reject');
-      if (accept) accept.addEventListener('click', function () { choose(true); });
-      if (reject) reject.addEventListener('click', function () { choose(false); });
-      if (document.documentElement.classList.contains('cookies-accepted')) hideBar();
-    });
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -140,18 +117,24 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LandscapingBusiness",
+    "@type": "HomeAndConstructionBusiness",
     "@id": "https://ehwlandscapes.com/#business",
     "name": "EHW Landscapes",
     "alternateName": "EHW Landscapes Hayling Island",
     "url": "https://ehwlandscapes.com/",
     "logo": "https://ehwlandscapes.com/assets/images/logo/ehw_logo_transparent.png",
-    "image": "https://ehwlandscapes.com/assets/images/work/gardens/garden-02.jpg",
+    "image": "https://ehwlandscapes.com/assets/images/work/landscaping/fence-side-after.jpg",
     "description": "Family-run hedge cutting, hedge trimming, lawn mowing and garden maintenance serving Hayling Island, Havant, Emsworth, Waterlooville, Cosham and the surrounding South Hampshire area. Hedges cut, shaped and reduced, lawns mown and edged, plus fencing, weeding, border mulching and ivy removal.",
     "telephone": "+44 7469 237953",
     "priceRange": "££",
     "currenciesAccepted": "GBP",
     "paymentAccepted": "Cash, Bank Transfer",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }],
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Hayling Island",
@@ -823,20 +806,6 @@
       <span class="label reveal">About</span>
       <blockquote class="about-statement reveal" data-anim="focus">Two brothers, one standard.</blockquote>
       <p class="about-body reveal">We&#8217;ve been cutting hedges and mowing lawns on Hayling Island since we were teenagers, and these days we work right across Havant, Emsworth, Waterlooville and Cosham. EHW Landscapes means the same thing today as it did then: show up, do the work, leave it better than you found it.</p>
-      <div class="about-stats reveal" data-anim="focus">
-        <div class="stat">
-          <span class="stat-n">12</span>
-          <span class="stat-l">Years</span>
-        </div>
-        <div class="stat">
-          <span class="stat-n">200+</span>
-          <span class="stat-l">Projects</span>
-        </div>
-        <div class="stat">
-          <span class="stat-n">2</span>
-          <span class="stat-l">Brothers</span>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -860,7 +829,6 @@
       <span class="marquee-item">Garden Transformations</span><span class="marquee-sep">✦</span>
       <span class="marquee-item">Free Quotes</span><span class="marquee-sep">✦</span>
       <span class="marquee-item">Family Run</span><span class="marquee-sep">✦</span>
-      <span class="marquee-item">Est. 2012</span><span class="marquee-sep">✦</span>
       <!-- duplicate for seamless loop -->
       <span class="marquee-item">Hedge Cutting</span><span class="marquee-sep">✦</span>
       <span class="marquee-item">Lawn Mowing</span><span class="marquee-sep">✦</span>
@@ -879,31 +847,11 @@
       <span class="marquee-item">Garden Transformations</span><span class="marquee-sep">✦</span>
       <span class="marquee-item">Free Quotes</span><span class="marquee-sep">✦</span>
       <span class="marquee-item">Family Run</span><span class="marquee-sep">✦</span>
-      <span class="marquee-item">Est. 2012</span><span class="marquee-sep">✦</span>
     </div>
   </div>
 
   <!-- TESTIMONIALS -->
-  <section class="testimonials-section">
-    <div class="container">
-      <div class="quotes-stack" data-stagger>
-        <div class="quote-item" data-stagger-item data-anim="tilt">
-          <p>&#8220;Showed up when they said. The garden looks incredible.&#8221;</p>
-          <cite>S.H., Hayling Island</cite>
-        </div>
-        <div class="quote-rule" aria-hidden="true"></div>
-        <div class="quote-item" data-stagger-item data-anim="tilt">
-          <p>&#8220;Proper craftsmen. Would recommend without hesitation.&#8221;</p>
-          <cite>M.R., Hayling Island</cite>
-        </div>
-        <div class="quote-rule" aria-hidden="true"></div>
-        <div class="quote-item" data-stagger-item data-anim="tilt">
-          <p>&#8220;They understood exactly what we wanted &#8212; and delivered.&#8221;</p>
-          <cite>J.P., Waterlooville</cite>
-        </div>
-      </div>
-    </div>
-  </section>
+
 
   <!-- FAQ -->
   <section class="section faq-section" id="faq">
@@ -986,7 +934,7 @@
         <span class="nap-divider" aria-hidden="true">·</span>
         <span class="nap-line">
           <span class="nap-label">Hours</span>
-          <span class="nap-value">Mon–Sat, 8am–6pm</span>
+          <span class="nap-value">Mon–Fri, 8am–5pm</span>
         </span>
       </div>
 

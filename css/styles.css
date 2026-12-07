@@ -1007,15 +1007,14 @@ select {
   letter-spacing: 0.04em;
 }
 
-.footer-nav a:hover,
-.footer-cookie-btn:hover {
+.footer-nav a:hover {
   color: rgba(240, 237, 229, 0.5);
 }
 
 .footer-cookie-btn {
   font-family: var(--font-mono);
   font-size: 0.62rem;
-  color: rgba(240, 237, 229, 0.2);
+  color: rgba(240, 237, 229, 0.6);
   letter-spacing: 0.04em;
   background: none;
   border: 0;
@@ -1024,8 +1023,18 @@ select {
   transition: color 0.2s ease;
 }
 
+.footer-cookie-btn:hover,
+.footer-cookie-btn:focus-visible {
+  color: rgba(240, 237, 229, 0.9);
+}
+
+.footer-cookie-btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
 /* Consent bar — cream card so it stays visible on the dark contact section */
-html.cookies-accepted .cookie-bar {
+html.cookies-chosen .cookie-bar {
   display: none;
 }
 
